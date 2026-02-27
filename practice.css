@@ -1,155 +1,54 @@
 body {
-    background-color: #0a0a0a; 
-    padding: 0px;
-    margin: 0px;
+    background-color: black;
+    margin: 0;
+}
+
+.section1 {
+    background-color: rgb(17, 17, 18);
+}
+
+.block1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 500px;
+}
+
+.sub-block1 {
     color: white;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-
-.main {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 40px 20px;
-}
-
-/* Hero Section Layout */
-.hero-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 50px;
-    padding: 60px 0;
-}
-
-/* Left Side Styling */
-.hero-text {
-    flex: 1;
 }
 
 .market {
-    color: #555;
-    font-size: 0.75rem;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
+    width: 250px;
+    background-color: grey;
+    padding: 4px;
+    text-align: center;
+    margin: 10px;
+    color: rgb(44, 49, 49);
 }
 
-.header1 {
-    font-size: 4rem;
-    line-height: 1.1;
-    margin-bottom: 30px;
-    font-weight: 400;
+.invest {
+    background-color: rgb(17, 17, 18);
+    font-size: 60px;
+    width: 140%;
+    margin: 10px;
+    color: rgb(172, 169, 165);
 }
 
-.gold-italic {
-    color: #c5a059; /* Golden color */
-    font-style: italic;
-    font-family: serif;
+.gold {
+    color: goldenrod;
 }
 
-.desc {
-    color: #888;
-    max-width: 500px;
-    line-height: 1.6;
-    margin-bottom: 40px;
+.para1 {
+    margin: 10px;
+    line-height: 22px;
 }
 
-.button-group {
-    display: flex;
-    gap: 20px;
+.sub-block2 {
+
 }
 
-button {
-    padding: 15px 30px;
-    cursor: pointer;
-    font-weight: bold;
-    letter-spacing: 1px;
-    font-size: 0.8rem;
-    transition: 0.3s;
-}
-
-.btn-filled {
-    background: #c5a059;
-    border: none;
-    color: black;
-}
-
-.btn-outline {
-    background: transparent;
-    border: 1px solid #c5a059;
-    color: #c5a059;
-}
-
-.btn-filled:hover { background: #e2b96c; }
-
-/* Right Side Styling (Price Card) */
-.price-card {
-    background: #151515;
-    width: 450px;
-    padding: 40px;
-    border-top: 2px solid #c5a059;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
-}
-
-.card-header {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 20px;
-}
-
-.label { color: #555; font-size: 0.7rem; }
-.live-tag { color: #c5a059; font-size: 0.7rem; }
-
-.main-price { margin-bottom: 10px; }
-.currency { font-size: 1.5rem; vertical-align: top; margin-right: 5px; }
-.price-value { font-size: 3.5rem; font-weight: 300; }
-
-.price-change {
-    background: rgba(0, 255, 0, 0.05);
-    color: #4caf50;
-    padding: 5px 12px;
-    display: inline-block;
-    border-radius: 4px;
-    font-size: 0.85rem;
-    margin-bottom: 30px;
-}
-
-/* Mini Grid inside the card */
-.grid-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-}
-
-.grid-item {
-    background: #1a1a1a;
-    padding: 20px;
-}
-
-.grid-label { color: #555; font-size: 0.65rem; margin-bottom: 10px; }
-.grid-price { font-size: 1.2rem; margin-bottom: 5px; }
-.grid-pct { font-size: 0.75rem; }
-
-.positive { color: #4caf50; }
-.negative { color: #f44336; }
-
-/* Footer Styling */
-.foot {
-    display: flex;
-    gap: 80px;
-    margin-top: 80px;
-    padding-top: 40px;
-    border-top: 1px solid #222;
-}
-
-.stat-value { font-size: 2rem; color: #c5a059; margin-bottom: 5px; }
-.stat-label { color: #555; font-size: 0.75rem; letter-spacing: 1px; }
-
-/* Responsive adjustments */
-@media (max-width: 900px) {
-    .hero-container { flex-direction: column; text-align: center; }
-    .hero-text { display: flex; flex-direction: column; align-items: center; }
-    .foot { justify-content: center; gap: 30px; flex-wrap: wrap; }
+.block2 {
+    display: block;
+    background-color: rgb(8, 7, 7);
 }
